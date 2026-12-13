@@ -1,12 +1,20 @@
+#include <array>
 #include <iostream>
+#include <string>
 
 int main() {
-    std::cout << "Hello, World" << std::endl;
-    std::cout << "Hola, Mundo" << std::endl;
-    std::cout << "Bonjour, le Monde" << std::endl;
-    std::cout << "Hallo, Welt" << std::endl;
-    std::cout << "Ciao, Mondo" << std::endl;
-    std::cout << "Konnichiwa, Sekai" << std::endl;
-    std::cout << "Ola, Mundo" << std::endl;
+    const std::array<std::string, 7> greetings = {
+        "Hello, World",
+        "Hola, Mundo",
+        "Bonjour, le Monde",
+        "Hallo, Welt",
+        "Ciao, Mondo",
+        "Konnichiwa, Sekai",
+        "Ola, Mundo"
+    };
+
+    for (const std::string& greeting : greetings) {
+        std::cout << greeting << std::endl;
+    }
     return 0;
 }
